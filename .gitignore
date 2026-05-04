@@ -1,0 +1,28 @@
+# Node modules (both frontend & backend)
+node_modules/
+**/node_modules/
+
+# Environment files
+.env
+.env.*
+
+# Build outputs
+dist/
+build/
+
+# Logs
+logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker
+*.pid
+
+# Vite
+frontend/dist/
+
+# Optional: coverage (tests)
+coverage/
